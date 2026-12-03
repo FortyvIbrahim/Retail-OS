@@ -22,4 +22,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"restaurants","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"industries","h":96,"c":"$Q2"}]]
-0:{"b":"T73FNdEWSzqgezotC6wyl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jVECEkYaO6L70I2GUyH_L","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
