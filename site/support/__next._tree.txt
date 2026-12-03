@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/09y1y-ip143jn.css","style"]
+:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/95c109acf44fb1dc-s.p.31rnap-za66mk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/19_ss_wzkwib9.css","style"]
+:HL["/_next/static/chunks/1ts2udr7ujiup.css","style"]
+:HL["/brand/posware-logo-white.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"support","h":96,"c":"$Q2"}]]
+0:{"b":"SejmofYsrLpF3NrJ617Y7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
