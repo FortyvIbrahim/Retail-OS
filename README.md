@@ -8,10 +8,10 @@ What is inside `site/`:
   with answers (click a question to open it)
 - Pricing page with the full plan comparison and its FAQ
 - Industry pages (7)
-- Support enquiry form (checks the fields, shows red borders) and the "Enquiry sent" page (no message is really sent)
+- No forms: Support and Talk to sales links also go to the Coming soon page
 - Coming soon page with the countdown to launch, 16 December 2026
 
-Every **Sign in** and **Get started** button goes to the Coming soon page.
+Every **Sign in**, **Get started**, **Support** and **Talk to sales** link goes to the Coming soon page.
 
 ## Open it
 
@@ -48,5 +48,5 @@ GitHub Pages at a domain root): upload the contents of `site/`.
 ## Rebuild from the repo
 
     cd frontend/website
-    STATIC_EXPORT=1 NEXT_PUBLIC_LAUNCH_MODE=coming-soon npx next build
+    pnpm build:prototype
     # output: frontend/website/.next-static/  -> copy into site/
