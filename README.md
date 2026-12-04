@@ -10,6 +10,8 @@ What is inside `site/`:
 - Industry pages (7)
 - No forms: Support and Talk to sales links also go to the Coming soon page
 - Coming soon page with the countdown to launch, 16 December 2026
+- Legal and policy pages, linked from the footer (Product / Legal / Policies columns): Terms & conditions,
+  Privacy policy, Cookie policy, Acceptable use, Billing policy, Refund policy, Support & SLA, Data retention
 
 Every **Sign in**, **Get started**, **Support** and **Talk to sales** link goes to the Coming soon page.
 
