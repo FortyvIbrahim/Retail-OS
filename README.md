@@ -4,16 +4,21 @@ A click-through prototype of the Posware marketing website. Plain HTML, CSS and 
 no database, no sign-in.
 
 What is inside `site/`:
-- Landing page with plans (Starter ₹4,500, Growth ₹9,999, Enterprise Custom; Monthly / Yearly switch) and the FAQ
-  with answers (click a question to open it)
+- Landing page with the product video (`site/video/posware-demo.mp4`, 1080p, 2 min 18 s) in "See Posware in action",
+  plans (Starter ₹4,599, Growth ₹9,999, Enterprise Custom; Monthly / Yearly switch) and the FAQ with answers
 - Pricing page with the full plan comparison and its FAQ
 - Industry pages (7)
-- No forms: Support and Talk to sales links also go to the Coming soon page
-- Coming soon page with the countdown to launch, 16 December 2026
+- Support / Book a demo form (`/support`). It sends the enquiry to the Posware API (https://app.staging.posware.in,
+  POST /api/sales/enquiries), which saves it and emails the sales team (SALES_ENQUIRY_EMAILS on that server).
+  The API only accepts the form from addresses listed in WEBSITE_ORIGIN on that server: add this site's Vercel address there.
 - Legal and policy pages, linked from the footer (Product / Legal / Policies columns): Terms & conditions,
   Privacy policy, Cookie policy, Acceptable use, Billing policy, Refund policy, Support & SLA, Data retention
 
-Every **Sign in**, **Get started**, **Support** and **Talk to sales** link goes to the Coming soon page.
+Every **Sign in**, **Get started** and plan button opens the Book a demo form (no self sign-up; customers we set up
+sign in at the app directly).
+
+How it is made: in the POSWARE repo, `pnpm --filter @retailos/website build:prototype`, then copy
+`frontend/website/.next-static/` into `site/` (keep `site/video/`).
 
 ## Open it
 
