@@ -3,8 +3,8 @@
 :HL["/_next/static/media/95c109acf44fb1dc-s.p.31rnap-za66mk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/2biltv35ub23v.css","style"]
 :HL["/_next/static/chunks/19_ss_wzkwib9.css","style"]
-:HL["/_next/static/chunks/45a4fc9gqvv3m.css","style"]
+:HL["/_next/static/chunks/1smf1g9w4zvck.css","style"]
 :HL["/brand/posware-logo-white.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"pricing","h":96,"c":"$Q2"}]]
-0:{"b":"dkx2lrO2U0U5rsAVbWGNO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HPB7rFsLpSgosGxQy0ngd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
